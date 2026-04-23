@@ -1,0 +1,7 @@
+filetype:
+  image: [ jpg, jpeg, png, gif ]
+  video: [ mp4, mov, avi, mpeg ]
+  document: [ pdf, doc, docx, xls, xlsx, ppt, pptx, txt, md ]
+  compressed: [ zip, rar, tar, 7z ]
+  audio: [ mp3, m4a ]
+  other: [ ]

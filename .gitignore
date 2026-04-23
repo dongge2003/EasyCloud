@@ -1,0 +1,10 @@
+/.idea/
+/*.iml
+
+/src/test
+
+/target/
+/build/
+
+/src/main/resources/application-prod.yml
+/src/main/resources/application-dev.yml

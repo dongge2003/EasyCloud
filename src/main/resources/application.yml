@@ -1,0 +1,33 @@
+# 应用服务 WEB 访问端口
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: dev
+  config:
+    import: classpath:/file-category.yml
+  servlet:
+    multipart:
+      max-file-size: 3GB
+      max-request-size: 3GB
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    date-format: yyyy-MM-dd HH:mm:ss
+    deserialization:
+      fail-on-unknown-properties: true
+    locale: zh_CN
+    time-zone: Asia/Shanghai # 确保时区正确
+
+  main:
+    allow-bean-definition-overriding: true
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+jwt:
+  secret: "easycloud-easycloud-easycloud-easycloud"
+  expire: 3600000  # 10小时
+
